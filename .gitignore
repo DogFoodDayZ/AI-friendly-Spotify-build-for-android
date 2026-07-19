@@ -1,0 +1,16 @@
+﻿.gradle/
+build/
+app/build/
+local.properties
+.env
+.env.local
+.env.*
+google-services.json
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.iml
+.idea/
+.DS_Store
